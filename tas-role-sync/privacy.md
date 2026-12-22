@@ -59,7 +59,7 @@ Information is not used for advertising, sold, or used for profiling unrelated t
 - the run type, how it was started (manually or on schedule), the Discord user ID of the staff member who started it, its start and end times, and a summary of counts;
 - for each action: the server ID, affected user ID, role ID, action type (for example, grant, removal, skipped, or conflict), result, timestamp, and related details such as the member's display name, role names, and the reason for the action.
 
-**Retention:** At least once a year, TAS deletes synchronization log records that are more than twelve (12) months old. Because this cleanup happens periodically, a record may remain for up to about two years before it is deleted. Records may be deleted sooner on request (see Section 8). Records are kept longer only where needed to investigate a security incident, resolve a dispute, or meet a legal requirement.
+**Retention:** Synchronization log records are kept for seven (7) days. The Bot automatically deletes records older than seven days; the cleanup runs every hour. Records are kept longer only where needed to investigate a specific security incident or meet a legal requirement.
 
 **Audit channels and exports (Discord).** The Bot posts summaries of planned and completed changes to staff-only audit channels in the participating servers. These posts mention affected members and roles. When staff request it, the Bot also posts a conflict report (a CSV file listing Discord user ID, display name, and VIP roles in each participating server) to the same staff-only channel. These messages remain in Discord until staff delete them and are subject to Discord's own data practices.
 
@@ -95,7 +95,7 @@ You can ask what synchronization records exist about you, or request their delet
 
 TAS may verify that you control the account before disclosing or deleting information. Requests are handled under applicable law, subject to any security or legal retention exceptions. Deleting records held by TAS does not delete data held independently by Discord.
 
-If you leave a participating server, the Bot no longer processes your membership in that server. Existing log records are kept until the retention period in Section 5 ends, unless you request earlier deletion.
+If you leave a participating server, the Bot no longer processes your membership in that server. Existing log records are deleted automatically when the seven-day retention period in Section 5 ends.
 
 ## 9. Children's Privacy
 

@@ -67,7 +67,7 @@ TAS may perform maintenance, change functionality, or temporarily suspend operat
 
 The Bot processes limited Discord information to perform synchronization: Discord user IDs, display names and usernames, server and role IDs, members' roles in the participating servers, and the slash commands used by staff.
 
-The Bot keeps a synchronization log in a private database and posts reports to staff-only audit channels. At least once a year, log records more than twelve (12) months old are deleted.
+The Bot keeps a synchronization log in a private database and posts reports to staff-only audit channels. Log records are deleted automatically after seven (7) days.
 
 For details on what is processed, how long it is kept, and how to request access or deletion, see the [TAS RoleSync Privacy Policy](https://github.com/The-Acaddemy-Role-Play/the-academy-bots/blob/main/tas-role-sync/privacy.md).
 
