@@ -44,7 +44,7 @@ The Server Members intent is required to retrieve the member list of each partic
 Information is used only to:
 
 - determine and apply the role changes described in Section 1;
-- show authorized staff a preview of planned changes before anything is applied;
+- show authorized staff a preview of planned changes before a manually started run is applied;
 - record synchronization activity for staff review, auditing, and troubleshooting;
 - prevent unauthorized use of the Bot.
 
@@ -79,7 +79,7 @@ TAS maintains reasonable technical and administrative safeguards to protect info
 
 - restricting the Bot to approved servers;
 - requiring designated staff roles to run synchronization commands;
-- requiring staff confirmation of a preview before changes are applied;
+- requiring staff confirmation of a preview before a manually started run is applied, and limiting scheduled runs to the same fixed rules, with VIP conflicts always left for staff review;
 - keeping Bot credentials and database credentials out of the source code and limiting access to authorized personnel.
 
 No online service can guarantee absolute security.

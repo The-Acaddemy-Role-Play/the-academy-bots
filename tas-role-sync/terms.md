@@ -19,7 +19,7 @@ Its functions are started by authorized staff with slash commands:
 - **`/syncvip`:** compares VIP tier roles (VIP1, VIP2, VIP3) across the three servers. When two servers agree on a member's tier and the third server is missing it, the Bot adds the missing role. When the servers disagree in a way the Bot cannot settle automatically, it makes no change and flags the member for staff review.
 - **`/syncroles`:** grants the Ambassador Member role in the Ambassador server to members who hold the Partnered Member role in the Partnered server, and removes the Ambassador Pre-Whitelisted role from members who already hold the Ambassador Member role.
 
-Every run shows the staff member a preview of the planned changes. No changes are applied until that staff member confirms. TAS may also enable scheduled runs of the same synchronization.
+When staff start a run, the Bot shows them a preview of the planned changes, and no changes are applied until that staff member confirms. TAS may also enable scheduled runs, which apply the same rules automatically without a preview and post their results to the audit channels. Scheduled runs never change members flagged for VIP conflict review.
 
 The Bot records synchronization activity for staff review and troubleshooting, and posts summaries to staff-only audit channels.
 
